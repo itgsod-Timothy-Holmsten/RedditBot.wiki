@@ -1,6 +1,6 @@
 # RedditBot API
 
-# User
+# User(object)
 
 ## Methods
 
@@ -40,7 +40,7 @@ A bool that shows if the user is logged in or not
 
 Stores the session and is handling the cookies :D
 
-# Login
+# Login(object)
 
 ## Methods
 
