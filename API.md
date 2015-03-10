@@ -40,8 +40,14 @@ A bool that shows if the user is logged in or not
 
 Stores the session and is handling the cookies :D
 
+# Login
 
+## Methods
 
+	Login(self, user)
 
+On initialise it will try to login with the user's user credentials.
 
+## Properties
 
+None for the moment
